@@ -19,5 +19,7 @@ Configuração de redes sem fio e NAT.
 
   Cisco Packet Tracer
   TCP/IP
+  
   Roteamento
+  
   NAT
