@@ -15,7 +15,8 @@ Rotas estáticas, RIP e OSPF.
 
 Configuração de redes sem fio e NAT.
 
-🛠️ Tecnologias
+🛠️ Tecnologias:
+
   Cisco Packet Tracer
   TCP/IP
   Roteamento
